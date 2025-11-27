@@ -18,7 +18,7 @@ export class LifecycleComponent implements OnInit {
    * good enough.
    */
   ngOnInit(): void {
-    this.time = dateTimestampProvider.now();
+    this.time = Date.now();
   }
 
   /**
